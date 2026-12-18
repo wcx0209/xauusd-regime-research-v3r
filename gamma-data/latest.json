@@ -1,15 +1,15 @@
 {
-  "asOf": "2026-12-17T21:31:21Z",
-  "source": "yfinance_GLD_chain:dealer_sign_proxy;front=2026-12-17;front_label=0dte;expiries=8;xau=gold_api",
-  "xauPrice": 3700.3,
-  "gldPrice": 339.19,
-  "netGamma0dte": -55724452.92,
-  "netGammaAll": -47787278.85,
-  "expectedMoveGld": 0.415,
-  "gammaFlip": 339.334,
-  "gammaPin": 339.0,
+  "asOf": "2026-12-18T01:01:46Z",
+  "source": "yfinance_GLD_chain:dealer_sign_proxy;front=2026-12-18;front_label=0dte;expiries=8;xau=gold_api",
+  "xauPrice": 3701.52,
+  "gldPrice": 335.09,
+  "netGamma0dte": -111179552.23,
+  "netGammaAll": -443277985.91,
+  "expectedMoveGld": 5.69,
+  "gammaFlip": 345.4306,
+  "gammaPin": 335.0,
   "callWall": 340.0,
-  "putWall": 339.0,
-  "secondCallWall": 342.0,
-  "secondPutWall": 335.0
+  "putWall": 335.0,
+  "secondCallWall": 350.0,
+  "secondPutWall": 330.0
 }
