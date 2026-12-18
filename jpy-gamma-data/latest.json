@@ -1,22 +1,22 @@
 {
-  "asOf": "2026-12-18T19:18:50Z",
+  "asOf": "2026-12-18T23:08:10Z",
   "source": "yfinance_FXY_chain:call_plus_put_minus_proxy",
   "proxySymbol": "FXY",
-  "fxyPrice": 56.675,
-  "usdJpyPrice": 161.621,
+  "fxyPrice": 56.6,
+  "usdJpyPrice": 161.779,
   "expiries": [
     "2026-12-18",
     "2027-01-15",
     "2027-03-19"
   ],
   "contractRows": 64,
-  "netGammaProxy": 2920.259061501557,
+  "netGammaProxy": 2699.3878449373506,
   "rows": [
     {
       "strike": 136.75,
       "call_oi": 1,
       "put_oi": 0,
-      "call_gamma": 1.6722500595972741e-06,
+      "call_gamma": 6.203114301437858e-10,
       "put_gamma": 0.0,
       "expiry": "2026-12-18"
     },
@@ -24,15 +24,15 @@
       "strike": 138.75,
       "call_oi": 49,
       "put_oi": 0,
-      "call_gamma": 3.33678962500525e-06,
+      "call_gamma": 1.88995659801295e-09,
       "put_gamma": 0.0,
       "expiry": "2026-12-18"
     },
     {
-      "strike": 141.0,
+      "strike": 140.75,
       "call_oi": 108,
       "put_oi": 0,
-      "call_gamma": 1.6386857228295068e-85,
+      "call_gamma": 2.3211660159849084e-146,
       "put_gamma": 0.0,
       "expiry": "2026-12-18"
     },
@@ -40,95 +40,95 @@
       "strike": 143.0,
       "call_oi": 27,
       "put_oi": 0,
-      "call_gamma": 2.077463076096859e-67,
+      "call_gamma": 1.5897537639483923e-115,
       "put_gamma": 0.0,
       "expiry": "2026-12-18"
     },
     {
-      "strike": 150.25,
+      "strike": 150.0,
       "call_oi": 630,
       "put_oi": 1,
-      "call_gamma": 3.4326118123739944e-12,
-      "put_gamma": 0.00018858779914208217,
+      "call_gamma": 9.923735388587048e-20,
+      "put_gamma": 8.299654824541752e-12,
       "expiry": "2026-12-18"
     },
     {
-      "strike": 152.75,
+      "strike": 152.5,
       "call_oi": 10401,
       "put_oi": 3,
-      "call_gamma": 6.317423826354156e-11,
-      "put_gamma": 0.00014269389397994327,
+      "call_gamma": 4.03744550088355e-18,
+      "put_gamma": 1.3166363973822978e-08,
       "expiry": "2026-12-18"
     },
     {
       "strike": 155.25,
       "call_oi": 2369,
       "put_oi": 5,
-      "call_gamma": 2.1738096523393812e-07,
-      "put_gamma": 0.0010383492359454535,
+      "call_gamma": 6.346735457636895e-12,
+      "put_gamma": 6.346735457636894e-12,
       "expiry": "2026-12-18"
     },
     {
-      "strike": 158.0,
+      "strike": 157.75,
       "call_oi": 817,
       "put_oi": 379,
-      "call_gamma": 1.527771351759785e-05,
-      "put_gamma": 0.00014786614612091923,
+      "call_gamma": 2.9766062682340474e-09,
+      "put_gamma": 0.00039670008617856097,
       "expiry": "2026-12-18"
     },
     {
       "strike": 160.75,
       "call_oi": 1016,
       "put_oi": 1107,
-      "call_gamma": 0.04474345789047795,
-      "put_gamma": 0.3777197999170171,
+      "call_gamma": 0.0005837400620127464,
+      "put_gamma": 0.023893824729939516,
       "expiry": "2026-12-18"
     },
     {
       "strike": 163.5,
       "call_oi": 1434,
       "put_oi": 474,
-      "call_gamma": 0.34459730598653976,
-      "put_gamma": 0.0009359284919028281,
+      "call_gamma": 0.04746445876095859,
+      "put_gamma": 1.8412953140928626e-05,
       "expiry": "2026-12-18"
     },
     {
       "strike": 166.5,
       "call_oi": 106,
       "put_oi": 0,
-      "call_gamma": 0.058816473708137265,
+      "call_gamma": 0.03186470394507127,
       "put_gamma": 0.0,
       "expiry": "2026-12-18"
     },
     {
-      "strike": 169.75,
+      "strike": 169.5,
       "call_oi": 23,
       "put_oi": 116,
-      "call_gamma": 4.117979060997195e-10,
-      "put_gamma": 6.03035887701555e-06,
+      "call_gamma": 3.4492153521835632e-09,
+      "put_gamma": 3.4492153521835636e-09,
       "expiry": "2026-12-18"
     },
     {
       "strike": 172.75,
       "call_oi": 2,
       "put_oi": 18,
-      "call_gamma": 2.236988519601179e-11,
-      "put_gamma": 3.7664732729947555e-05,
+      "call_gamma": 8.332958349468841e-11,
+      "put_gamma": 9.71620275211663e-08,
       "expiry": "2026-12-18"
     },
     {
-      "strike": 176.25,
+      "strike": 176.0,
       "call_oi": 2,
       "put_oi": 50,
-      "call_gamma": 0.03978465365474733,
-      "put_gamma": 0.000202469599859525,
+      "call_gamma": 0.027425199926465867,
+      "put_gamma": 1.999768558831511e-06,
       "expiry": "2026-12-18"
     },
     {
       "strike": 179.5,
       "call_oi": 3,
       "put_oi": 0,
-      "call_gamma": 0.011501504090746796,
+      "call_gamma": 0.0033683599604582026,
       "put_gamma": 0.0,
       "expiry": "2026-12-18"
     },
@@ -136,7 +136,7 @@
       "strike": 183.25,
       "call_oi": 4,
       "put_oi": 0,
-      "call_gamma": 0.0012745113892674827,
+      "call_gamma": 3.0571489317477064e-18,
       "put_gamma": 0.0,
       "expiry": "2026-12-18"
     },
@@ -144,7 +144,7 @@
       "strike": 96.5,
       "call_oi": 666,
       "put_oi": 0,
-      "call_gamma": 6.901411039971334e-05,
+      "call_gamma": 6.432744533996718e-05,
       "put_gamma": 0.0,
       "expiry": "2027-01-15"
     },
@@ -152,7 +152,7 @@
       "strike": 101.75,
       "call_oi": 207,
       "put_oi": 0,
-      "call_gamma": 0.00769179222610361,
+      "call_gamma": 0.007644753027699507,
       "put_gamma": 0.0,
       "expiry": "2027-01-15"
     },
@@ -160,7 +160,7 @@
       "strike": 114.5,
       "call_oi": 1018,
       "put_oi": 0,
-      "call_gamma": 0.003126030339506173,
+      "call_gamma": 0.003017921201815087,
       "put_gamma": 0.0,
       "expiry": "2027-01-15"
     },
@@ -168,7 +168,7 @@
       "strike": 120.5,
       "call_oi": 26,
       "put_oi": 0,
-      "call_gamma": 0.011454131960252622,
+      "call_gamma": 0.011333950905416262,
       "put_gamma": 0.0,
       "expiry": "2027-01-15"
     },
@@ -176,7 +176,7 @@
       "strike": 125.5,
       "call_oi": 1710,
       "put_oi": 0,
-      "call_gamma": 0.014789302301304886,
+      "call_gamma": 0.014638455489276442,
       "put_gamma": 0.0,
       "expiry": "2027-01-15"
     },
@@ -184,7 +184,7 @@
       "strike": 127.25,
       "call_oi": 61,
       "put_oi": 0,
-      "call_gamma": 0.018214966287994364,
+      "call_gamma": 0.01807942031780542,
       "put_gamma": 0.0,
       "expiry": "2027-01-15"
     },
@@ -192,7 +192,7 @@
       "strike": 132.75,
       "call_oi": 19,
       "put_oi": 0,
-      "call_gamma": 0.021732695602098766,
+      "call_gamma": 0.021536251159078815,
       "put_gamma": 0.0,
       "expiry": "2027-01-15"
     },
@@ -200,7 +200,7 @@
       "strike": 134.75,
       "call_oi": 77,
       "put_oi": 0,
-      "call_gamma": 0.02472438318574112,
+      "call_gamma": 0.024527383004614656,
       "put_gamma": 0.0,
       "expiry": "2027-01-15"
     },
@@ -208,7 +208,7 @@
       "strike": 136.75,
       "call_oi": 45,
       "put_oi": 0,
-      "call_gamma": 0.02810898134759856,
+      "call_gamma": 0.02792329035254184,
       "put_gamma": 0.0,
       "expiry": "2027-01-15"
     },
@@ -216,15 +216,15 @@
       "strike": 138.75,
       "call_oi": 2312,
       "put_oi": 0,
-      "call_gamma": 0.030779350713250216,
+      "call_gamma": 0.02996482926638533,
       "put_gamma": 0.0,
       "expiry": "2027-01-15"
     },
     {
-      "strike": 141.0,
+      "strike": 140.75,
       "call_oi": 11581,
       "put_oi": 0,
-      "call_gamma": 0.01826484316574168,
+      "call_gamma": 0.017880438641622275,
       "put_gamma": 0.0,
       "expiry": "2027-01-15"
     },
@@ -232,15 +232,15 @@
       "strike": 143.0,
       "call_oi": 433,
       "put_oi": 0,
-      "call_gamma": 0.021713744316322326,
+      "call_gamma": 0.021221448569577996,
       "put_gamma": 0.0,
       "expiry": "2027-01-15"
     },
     {
-      "strike": 145.5,
+      "strike": 145.25,
       "call_oi": 302,
       "put_oi": 0,
-      "call_gamma": 0.04166736666013431,
+      "call_gamma": 0.033092331491366846,
       "put_gamma": 0.0,
       "expiry": "2027-01-15"
     },
@@ -248,71 +248,71 @@
       "strike": 147.75,
       "call_oi": 950,
       "put_oi": 0,
-      "call_gamma": 0.033712971849131405,
+      "call_gamma": 0.032778211168636426,
       "put_gamma": 0.0,
       "expiry": "2027-01-15"
     },
     {
-      "strike": 150.25,
+      "strike": 150.0,
       "call_oi": 703,
       "put_oi": 0,
-      "call_gamma": 0.05442365716203459,
+      "call_gamma": 0.061208150346323265,
       "put_gamma": 0.0,
       "expiry": "2027-01-15"
     },
     {
-      "strike": 152.75,
+      "strike": 152.5,
       "call_oi": 9522,
       "put_oi": 16,
-      "call_gamma": 0.07528077754732534,
-      "put_gamma": 0.07211772120696942,
+      "call_gamma": 0.07318159960078147,
+      "put_gamma": 0.06549647473564653,
       "expiry": "2027-01-15"
     },
     {
       "strike": 155.25,
       "call_oi": 2496,
       "put_oi": 135,
-      "call_gamma": 0.11544819707601352,
-      "put_gamma": 0.1110615863642181,
+      "call_gamma": 0.08687787416612006,
+      "put_gamma": 0.10689199753259061,
       "expiry": "2027-01-15"
     },
     {
-      "strike": 158.0,
+      "strike": 157.75,
       "call_oi": 5545,
       "put_oi": 1300,
-      "call_gamma": 0.19612153294493034,
-      "put_gamma": 0.19080482630869589,
+      "call_gamma": 0.19626107157172176,
+      "put_gamma": 0.1615083980621311,
       "expiry": "2027-01-15"
     },
     {
       "strike": 160.75,
       "call_oi": 2603,
       "put_oi": 994,
-      "call_gamma": 0.2959099162321006,
-      "put_gamma": 0.3434478761304199,
+      "call_gamma": 0.27955425402833095,
+      "put_gamma": 0.3383924672897074,
       "expiry": "2027-01-15"
     },
     {
       "strike": 163.5,
       "call_oi": 219,
       "put_oi": 163,
-      "call_gamma": 0.19889207147237603,
-      "put_gamma": 0.20459053837800606,
+      "call_gamma": 0.14292698339913018,
+      "put_gamma": 0.21682792778038837,
       "expiry": "2027-01-15"
     },
     {
       "strike": 166.5,
       "call_oi": 49,
       "put_oi": 1955,
-      "call_gamma": 0.10221616767757392,
-      "put_gamma": 0.11872562705222757,
+      "call_gamma": 0.10084974150307909,
+      "put_gamma": 0.12445585836097588,
       "expiry": "2027-01-15"
     },
     {
-      "strike": 169.75,
+      "strike": 169.5,
       "call_oi": 231,
       "put_oi": 0,
-      "call_gamma": 0.06798535169220403,
+      "call_gamma": 0.06744255691326384,
       "put_gamma": 0.0,
       "expiry": "2027-01-15"
     },
@@ -321,15 +321,15 @@
       "call_oi": 0,
       "put_oi": 335,
       "call_gamma": 0.0,
-      "put_gamma": 0.047965065608989214,
+      "put_gamma": 0.04894944633633971,
       "expiry": "2027-01-15"
     },
     {
       "strike": 183.25,
       "call_oi": 155,
       "put_oi": 2472,
-      "call_gamma": 0.030060212040204915,
-      "put_gamma": 0.01602804516821653,
+      "call_gamma": 0.0301048684377762,
+      "put_gamma": 0.01621258378448791,
       "expiry": "2027-01-15"
     },
     {
@@ -337,14 +337,14 @@
       "call_oi": 0,
       "put_oi": 7,
       "call_gamma": 0.0,
-      "put_gamma": 0.01429709959923928,
+      "put_gamma": 0.01438540190228134,
       "expiry": "2027-01-15"
     },
     {
-      "strike": 261.75,
+      "strike": 261.5,
       "call_oi": 292,
       "put_oi": 0,
-      "call_gamma": 0.003316902970435504,
+      "call_gamma": 0.004090974397072533,
       "put_gamma": 0.0,
       "expiry": "2027-01-15"
     },
@@ -352,7 +352,7 @@
       "strike": 134.75,
       "call_oi": 6,
       "put_oi": 0,
-      "call_gamma": 0.026923784769721664,
+      "call_gamma": 0.026779545058625943,
       "put_gamma": 0.0,
       "expiry": "2027-03-19"
     },
@@ -360,15 +360,15 @@
       "strike": 138.75,
       "call_oi": 321,
       "put_oi": 0,
-      "call_gamma": 8.182655789253012e-06,
+      "call_gamma": 6.628999511574096e-06,
       "put_gamma": 0.0,
       "expiry": "2027-03-19"
     },
     {
-      "strike": 141.0,
+      "strike": 140.75,
       "call_oi": 110,
       "put_oi": 0,
-      "call_gamma": 0.03554176095913474,
+      "call_gamma": 0.03527367085600825,
       "put_gamma": 0.0,
       "expiry": "2027-03-19"
     },
@@ -376,15 +376,15 @@
       "strike": 143.0,
       "call_oi": 3,
       "put_oi": 0,
-      "call_gamma": 0.028093430167028855,
+      "call_gamma": 0.027979178259662688,
       "put_gamma": 0.0,
       "expiry": "2027-03-19"
     },
     {
-      "strike": 145.5,
+      "strike": 145.25,
       "call_oi": 128,
       "put_oi": 0,
-      "call_gamma": 0.044892616308693414,
+      "call_gamma": 0.04446669266900197,
       "put_gamma": 0.0,
       "expiry": "2027-03-19"
     },
@@ -392,87 +392,87 @@
       "strike": 147.75,
       "call_oi": 476,
       "put_oi": 0,
-      "call_gamma": 0.05160802410737544,
+      "call_gamma": 0.051057607265591554,
       "put_gamma": 0.0,
       "expiry": "2027-03-19"
     },
     {
-      "strike": 150.25,
+      "strike": 150.0,
       "call_oi": 312,
       "put_oi": 0,
-      "call_gamma": 0.0001402988748604037,
+      "call_gamma": 9.7873148618392e-05,
       "put_gamma": 0.0,
       "expiry": "2027-03-19"
     },
     {
-      "strike": 152.75,
+      "strike": 152.5,
       "call_oi": 1719,
       "put_oi": 2,
-      "call_gamma": 0.0880483328735601,
-      "put_gamma": 0.07220134102338191,
+      "call_gamma": 0.08436086137643656,
+      "put_gamma": 0.062394784214180085,
       "expiry": "2027-03-19"
     },
     {
       "strike": 155.25,
       "call_oi": 1959,
       "put_oi": 16,
-      "call_gamma": 0.10386141055041426,
-      "put_gamma": 0.10546940842632176,
+      "call_gamma": 0.10511910367200478,
+      "put_gamma": 0.10874361864154794,
       "expiry": "2027-03-19"
     },
     {
-      "strike": 158.0,
+      "strike": 157.75,
       "call_oi": 458,
       "put_oi": 79,
-      "call_gamma": 0.09553424031935338,
-      "put_gamma": 0.15599988147175972,
+      "call_gamma": 0.0938275677774442,
+      "put_gamma": 0.19828455004747317,
       "expiry": "2027-03-19"
     },
     {
       "strike": 160.75,
       "call_oi": 1751,
       "put_oi": 94,
-      "call_gamma": 0.11755630622966941,
-      "put_gamma": 0.17111367299687935,
+      "call_gamma": 0.11514413777816476,
+      "put_gamma": 0.1616319498976245,
       "expiry": "2027-03-19"
     },
     {
       "strike": 163.5,
       "call_oi": 208,
       "put_oi": 6,
-      "call_gamma": 0.09387250055497032,
-      "put_gamma": 0.1278074701371397,
+      "call_gamma": 0.09236338019186342,
+      "put_gamma": 0.132673473545154,
       "expiry": "2027-03-19"
     },
     {
       "strike": 166.5,
       "call_oi": 62,
       "put_oi": 219,
-      "call_gamma": 0.06806925992090297,
-      "put_gamma": 0.10278149807137608,
+      "call_gamma": 0.06733063381053404,
+      "put_gamma": 0.10649471154511317,
       "expiry": "2027-03-19"
     },
     {
       "strike": 172.75,
       "call_oi": 12,
       "put_oi": 4499,
-      "call_gamma": 0.0430545637012412,
-      "put_gamma": 0.051305903846946666,
+      "call_gamma": 0.042809239779707235,
+      "put_gamma": 0.05237575917574133,
       "expiry": "2027-03-19"
     },
     {
-      "strike": 176.25,
+      "strike": 176.0,
       "call_oi": 15,
       "put_oi": 5,
-      "call_gamma": 0.036370700452956095,
-      "put_gamma": 0.04141737873116291,
+      "call_gamma": 0.03623810150328836,
+      "put_gamma": 0.04211404627726169,
       "expiry": "2027-03-19"
     },
     {
       "strike": 179.5,
       "call_oi": 34,
       "put_oi": 0,
-      "call_gamma": 0.027062110278740753,
+      "call_gamma": 0.026971449738982932,
       "put_gamma": 0.0,
       "expiry": "2027-03-19"
     },
@@ -480,15 +480,15 @@
       "strike": 183.25,
       "call_oi": 57,
       "put_oi": 250,
-      "call_gamma": 0.02403080014657794,
-      "put_gamma": 0.029245112477674588,
+      "call_gamma": 0.02396349445968908,
+      "put_gamma": 0.02959123814017928,
       "expiry": "2027-03-19"
     },
     {
-      "strike": 187.0,
+      "strike": 186.75,
       "call_oi": 25,
       "put_oi": 0,
-      "call_gamma": 0.023653076193866997,
+      "call_gamma": 0.02364579352336217,
       "put_gamma": 0.0,
       "expiry": "2027-03-19"
     },
@@ -496,23 +496,23 @@
       "strike": 190.75,
       "call_oi": 38,
       "put_oi": 0,
-      "call_gamma": 0.02103610445497639,
+      "call_gamma": 0.021041840427688908,
       "put_gamma": 0.0,
       "expiry": "2027-03-19"
     },
     {
-      "strike": 195.0,
+      "strike": 194.75,
       "call_oi": 21,
       "put_oi": 0,
-      "call_gamma": 0.0188285870315114,
+      "call_gamma": 0.018851061258459256,
       "put_gamma": 0.0,
       "expiry": "2027-03-19"
     },
     {
-      "strike": 199.25,
+      "strike": 199.0,
       "call_oi": 68,
       "put_oi": 0,
-      "call_gamma": 0.016681193430214618,
+      "call_gamma": 0.016693690380208258,
       "put_gamma": 0.0,
       "expiry": "2027-03-19"
     },
@@ -521,7 +521,7 @@
       "call_oi": 0,
       "put_oi": 1,
       "call_gamma": 0.0,
-      "put_gamma": 0.01517551956458864,
+      "put_gamma": 0.01529416742939402,
       "expiry": "2027-03-19"
     }
   ]
