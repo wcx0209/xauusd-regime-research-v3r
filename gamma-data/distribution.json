@@ -1,296 +1,296 @@
 {
-  "asOf": "2026-12-21T19:32:26Z",
-  "source": "yfinance_GLD_chain:dealer_sign_proxy;front=2026-12-21;front_label=0dte;expiries=8;xau=gold_api",
-  "gldPrice": 331.14,
-  "xauPrice": 3615.9099,
+  "asOf": "2026-12-22T01:53:52Z",
+  "source": "yfinance_GLD_chain:dealer_sign_proxy;front=2026-12-22;front_label=0dte;expiries=8;xau=gold_api",
+  "gldPrice": 333.99,
+  "xauPrice": 3615.53,
   "rows": [
     {
-      "strike": 305.0,
-      "callGex": 115444.17,
-      "putGex": -1924196.82,
-      "netGex": -1808752.64,
-      "callOi": 146,
-      "putOi": 4234
-    },
-    {
-      "strike": 310.0,
-      "callGex": 421035.58,
-      "putGex": -1570728.8,
-      "netGex": -1149693.23,
-      "callOi": 384,
-      "putOi": 2248
-    },
-    {
       "strike": 315.0,
-      "callGex": 337736.69,
-      "putGex": -3871632.97,
-      "netGex": -3533896.28,
-      "callOi": 225,
-      "putOi": 3072
-    },
-    {
-      "strike": 319.0,
-      "callGex": 38256.75,
-      "putGex": -1613560.09,
-      "netGex": -1575303.34,
-      "callOi": 19,
-      "putOi": 1126
+      "callGex": 318463.04,
+      "putGex": -3060786.25,
+      "netGex": -2742323.21,
+      "callOi": 253,
+      "putOi": 3100
     },
     {
       "strike": 320.0,
-      "callGex": 2368049.64,
-      "putGex": -14815830.23,
-      "netGex": -12447780.59,
-      "callOi": 1165,
-      "putOi": 7118
+      "callGex": 2412373.81,
+      "putGex": -12194736.8,
+      "netGex": -9782362.99,
+      "callOi": 1384,
+      "putOi": 7360
     },
     {
       "strike": 322.0,
-      "callGex": 53180.51,
-      "putGex": -2158369.54,
-      "netGex": -2105189.04,
-      "callOi": 24,
-      "putOi": 1345
-    },
-    {
-      "strike": 324.0,
-      "callGex": 119195.4,
-      "putGex": -3895050.9,
-      "netGex": -3775855.5,
-      "callOi": 41,
-      "putOi": 1330
-    },
-    {
-      "strike": 325.0,
-      "callGex": 1475823.63,
-      "putGex": -9450308.24,
-      "netGex": -7974484.61,
-      "callOi": 542,
-      "putOi": 2704
-    },
-    {
-      "strike": 326.0,
-      "callGex": 190290.73,
-      "putGex": -6332075.94,
-      "netGex": -6141785.21,
-      "callOi": 49,
-      "putOi": 1543
-    },
-    {
-      "strike": 327.0,
-      "callGex": 479724.61,
-      "putGex": -4704435.59,
-      "netGex": -4224710.98,
-      "callOi": 113,
-      "putOi": 1358
-    },
-    {
-      "strike": 328.0,
-      "callGex": 273044.1,
-      "putGex": -6030393.28,
-      "netGex": -5757349.18,
+      "callGex": 177384.45,
+      "putGex": -1850368.47,
+      "netGex": -1672984.03,
       "callOi": 100,
       "putOi": 1012
     },
     {
+      "strike": 324.0,
+      "callGex": 373019.61,
+      "putGex": -3016051.47,
+      "netGex": -2643031.86,
+      "callOi": 191,
+      "putOi": 1340
+    },
+    {
+      "strike": 325.0,
+      "callGex": 1435433.46,
+      "putGex": -7136043.95,
+      "netGex": -5700610.49,
+      "callOi": 599,
+      "putOi": 2775
+    },
+    {
+      "strike": 326.0,
+      "callGex": 299844.67,
+      "putGex": -4692893.86,
+      "netGex": -4393049.19,
+      "callOi": 128,
+      "putOi": 1580
+    },
+    {
+      "strike": 327.0,
+      "callGex": 408477.48,
+      "putGex": -3504024.84,
+      "netGex": -3095547.36,
+      "callOi": 119,
+      "putOi": 1099
+    },
+    {
+      "strike": 328.0,
+      "callGex": 236727.41,
+      "putGex": -3551914.55,
+      "netGex": -3315187.14,
+      "callOi": 76,
+      "putOi": 1050
+    },
+    {
       "strike": 329.0,
-      "callGex": 880208.69,
-      "putGex": -27642827.55,
-      "netGex": -26762618.86,
-      "callOi": 190,
-      "putOi": 3865
+      "callGex": 764772.78,
+      "putGex": -16563438.87,
+      "netGex": -15798666.09,
+      "callOi": 202,
+      "putOi": 3702
     },
     {
       "strike": 330.0,
-      "callGex": 3190818.31,
-      "putGex": -30499216.88,
-      "netGex": -27308398.58,
-      "callOi": 715,
-      "putOi": 5451
+      "callGex": 3741521.26,
+      "putGex": -24842850.17,
+      "netGex": -21101328.91,
+      "callOi": 1291,
+      "putOi": 5571
     },
     {
       "strike": 331.0,
-      "callGex": 3497350.59,
-      "putGex": -51001512.83,
-      "netGex": -47504162.24,
-      "callOi": 171,
-      "putOi": 1368
+      "callGex": 1566950.34,
+      "putGex": -5628344.46,
+      "netGex": -4061394.11,
+      "callOi": 569,
+      "putOi": 1203
     },
     {
       "strike": 332.0,
-      "callGex": 1797438.34,
-      "putGex": -11601067.71,
-      "netGex": -9803629.37,
-      "callOi": 317,
-      "putOi": 1438
+      "callGex": 1572248.29,
+      "putGex": -9723270.24,
+      "netGex": -8151021.95,
+      "callOi": 309,
+      "putOi": 1613
     },
     {
       "strike": 333.0,
-      "callGex": 6240163.95,
-      "putGex": -4943421.74,
-      "netGex": 1296742.21,
-      "callOi": 1050,
-      "putOi": 848
+      "callGex": 7166338.79,
+      "putGex": -4658874.71,
+      "netGex": 2507464.08,
+      "callOi": 1448,
+      "putOi": 896
     },
     {
       "strike": 334.0,
-      "callGex": 1754758.08,
-      "putGex": -2268200.53,
-      "netGex": -513442.45,
-      "callOi": 399,
-      "putOi": 609
+      "callGex": 3001867.56,
+      "putGex": -2913753.79,
+      "netGex": 88113.77,
+      "callOi": 870,
+      "putOi": 690
     },
     {
       "strike": 335.0,
-      "callGex": 4926199.76,
-      "putGex": -13623386.51,
-      "netGex": -8697186.75,
-      "callOi": 1441,
-      "putOi": 3029
+      "callGex": 6128776.1,
+      "putGex": -15368830.56,
+      "netGex": -9240054.45,
+      "callOi": 1394,
+      "putOi": 3204
     },
     {
       "strike": 336.0,
-      "callGex": 962346.81,
-      "putGex": -2318025.11,
-      "netGex": -1355678.3,
-      "callOi": 310,
-      "putOi": 607
+      "callGex": 1292885.21,
+      "putGex": -2847323.71,
+      "netGex": -1554438.5,
+      "callOi": 269,
+      "putOi": 718
     },
     {
       "strike": 337.0,
-      "callGex": 2409643.24,
-      "putGex": -1683405.92,
-      "netGex": 726237.32,
-      "callOi": 637,
-      "putOi": 428
+      "callGex": 3184630.43,
+      "putGex": -2625972.38,
+      "netGex": 558658.06,
+      "callOi": 653,
+      "putOi": 687
     },
     {
       "strike": 338.0,
-      "callGex": 3251302.15,
-      "putGex": -2198792.77,
-      "netGex": 1052509.39,
-      "callOi": 1035,
-      "putOi": 590
+      "callGex": 4762228.47,
+      "putGex": -3726072.17,
+      "netGex": 1036156.3,
+      "callOi": 1170,
+      "putOi": 945
     },
     {
       "strike": 339.0,
-      "callGex": 1421718.33,
-      "putGex": -700677.91,
-      "netGex": 721040.43,
-      "callOi": 612,
-      "putOi": 288
+      "callGex": 3279341.42,
+      "putGex": -1113643.96,
+      "netGex": 2165697.47,
+      "callOi": 982,
+      "putOi": 315
     },
     {
       "strike": 340.0,
-      "callGex": 7379603.62,
-      "putGex": -9028470.44,
-      "netGex": -1648866.82,
-      "callOi": 4885,
-      "putOi": 3392
+      "callGex": 10791316.16,
+      "putGex": -13459681.64,
+      "netGex": -2668365.48,
+      "callOi": 3016,
+      "putOi": 3776
     },
     {
       "strike": 341.0,
-      "callGex": 2935113.68,
-      "putGex": -461068.74,
-      "netGex": 2474044.94,
-      "callOi": 1692,
-      "putOi": 179
+      "callGex": 5454793.6,
+      "putGex": -1074229.68,
+      "netGex": 4380563.92,
+      "callOi": 1529,
+      "putOi": 374
     },
     {
       "strike": 342.0,
-      "callGex": 1550814.91,
-      "putGex": -669727.25,
-      "netGex": 881087.66,
-      "callOi": 1148,
-      "putOi": 305
+      "callGex": 2828953.81,
+      "putGex": -978139.28,
+      "netGex": 1850814.52,
+      "callOi": 967,
+      "putOi": 308
     },
     {
       "strike": 343.0,
-      "callGex": 2397003.09,
-      "putGex": -192312.71,
-      "netGex": 2204690.38,
-      "callOi": 1591,
-      "putOi": 108
+      "callGex": 3749248.69,
+      "putGex": -622490.82,
+      "netGex": 3126757.87,
+      "callOi": 1355,
+      "putOi": 259
     },
     {
       "strike": 344.0,
-      "callGex": 2095679.85,
-      "putGex": -198280.17,
-      "netGex": 1897399.68,
-      "callOi": 1368,
-      "putOi": 136
+      "callGex": 3943860.59,
+      "putGex": -462395.82,
+      "netGex": 3481464.77,
+      "callOi": 1633,
+      "putOi": 175
     },
     {
       "strike": 345.0,
-      "callGex": 7064327.85,
-      "putGex": -2691005.84,
-      "netGex": 4373322.01,
-      "callOi": 4581,
-      "putOi": 1626
+      "callGex": 11162937.85,
+      "putGex": -4228672.67,
+      "netGex": 6934265.18,
+      "callOi": 4792,
+      "putOi": 1694
     },
     {
       "strike": 346.0,
-      "callGex": 1824104.35,
-      "putGex": -63599.76,
-      "netGex": 1760504.59,
-      "callOi": 2346,
-      "putOi": 51
+      "callGex": 4798462.71,
+      "putGex": -536301.22,
+      "netGex": 4262161.49,
+      "callOi": 2353,
+      "putOi": 256
     },
     {
       "strike": 347.0,
-      "callGex": 1241239.97,
-      "putGex": -734686.42,
-      "netGex": 506553.55,
-      "callOi": 1655,
-      "putOi": 567
+      "callGex": 3151737.71,
+      "putGex": -1277646.39,
+      "netGex": 1874091.31,
+      "callOi": 1752,
+      "putOi": 595
+    },
+    {
+      "strike": 349.0,
+      "callGex": 2574765.64,
+      "putGex": -61776.83,
+      "netGex": 2512988.81,
+      "callOi": 2001,
+      "putOi": 33
     },
     {
       "strike": 350.0,
-      "callGex": 10280267.22,
-      "putGex": -3190768.76,
-      "netGex": 7089498.46,
-      "callOi": 12034,
-      "putOi": 2795
+      "callGex": 16697229.43,
+      "putGex": -5617825.1,
+      "netGex": 11079404.34,
+      "callOi": 11793,
+      "putOi": 3122
+    },
+    {
+      "strike": 351.0,
+      "callGex": 2105001.16,
+      "putGex": -31429.95,
+      "netGex": 2073571.21,
+      "callOi": 1957,
+      "putOi": 19
     },
     {
       "strike": 352.0,
-      "callGex": 1722599.3,
-      "putGex": -58953.01,
-      "netGex": 1663646.29,
-      "callOi": 2334,
-      "putOi": 77
+      "callGex": 2910937.4,
+      "putGex": -125548.19,
+      "netGex": 2785389.21,
+      "callOi": 2333,
+      "putOi": 84
+    },
+    {
+      "strike": 353.0,
+      "callGex": 1916612.95,
+      "putGex": -201746.33,
+      "netGex": 1714866.62,
+      "callOi": 2246,
+      "putOi": 141
     },
     {
       "strike": 355.0,
-      "callGex": 1550676.47,
-      "putGex": -460855.57,
-      "netGex": 1089820.9,
-      "callOi": 3060,
-      "putOi": 817
+      "callGex": 3130650.86,
+      "putGex": -1532154.66,
+      "netGex": 1598496.2,
+      "callOi": 3229,
+      "putOi": 1159
     },
     {
       "strike": 360.0,
-      "callGex": 2674714.75,
-      "putGex": -44698.08,
-      "netGex": 2630016.67,
-      "callOi": 5679,
-      "putOi": 96
+      "callGex": 4337319.63,
+      "putGex": -943888.55,
+      "netGex": 3393431.08,
+      "callOi": 5648,
+      "putOi": 920
     },
     {
       "strike": 370.0,
-      "callGex": 4186943.25,
-      "putGex": -298.7,
-      "netGex": 4186644.56,
-      "callOi": 16377,
-      "putOi": 1
+      "callGex": 7556794.94,
+      "putGex": -72330.56,
+      "netGex": 7484464.38,
+      "callOi": 18728,
+      "putOi": 105
     },
     {
       "strike": 380.0,
-      "callGex": 1355926.19,
-      "putGex": 0.0,
-      "netGex": 1355926.19,
-      "callOi": 10541,
-      "putOi": 0
+      "callGex": 2321945.79,
+      "putGex": -3576.95,
+      "netGex": 2318368.84,
+      "callOi": 10809,
+      "putOi": 7
     }
   ]
 }
