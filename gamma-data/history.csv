@@ -164,3 +164,4 @@ asOf,source,xauPrice,gldPrice,netGamma0dte,netGammaAll,expectedMoveGld,gammaFlip
 2026-12-23T02:57:33Z,yfinance_GLD_chain:dealer_sign_proxy;front=2026-12-23;front_label=0dte;expiries=8;xau=gold_api,3606.27,331.29,-9697758.45,-445939672.56,3.785,345.0437,330.0,350.0,330.0,345.0,320.0
 2026-12-23T10:58:20Z,yfinance_GLD_chain:dealer_sign_proxy;front=2026-12-23;front_label=0dte;expiries=8;xau=gold_api,3605.76,331.29,2848480.99,62502892.43,1.22,329.5524,333.0,333.0,310.0,332.0,320.0
 2026-12-23T18:15:00Z,yfinance_GLD_chain:dealer_sign_proxy;front=2026-12-23;front_label=0dte;expiries=8;xau=gold_api,3602.26,329.83,-30783126.13,-518030150.2,1.055,338.3469,330.0,350.0,320.0,330.0,329.0
+2026-12-23T23:33:22Z,yfinance_GLD_chain:dealer_sign_proxy;front=2026-12-23;front_label=0dte;expiries=8;xau=gold_api,3626.1699,331.31,23699355.5,-395867189.7,0.685,338.7609,330.0,350.0,330.0,340.0,320.0
