@@ -1,15 +1,15 @@
 {
-  "asOf": "2026-12-27T19:12:36Z",
+  "asOf": "2026-12-27T23:18:30Z",
   "source": "yfinance_GLD_chain:dealer_sign_proxy;front=2026-12-28;front_label=nearest;expiries=7;xau=gold_api",
-  "xauPrice": 3636.99,
+  "xauPrice": 3632.05,
   "gldPrice": 332.44,
-  "netGamma0dte": 9164479.04,
-  "netGammaAll": 38461189.07,
+  "netGamma0dte": 5951889.9,
+  "netGammaAll": 34455487.02,
   "expectedMoveGld": 3.625,
-  "gammaFlip": 331.1713,
+  "gammaFlip": 331.3334,
   "gammaPin": 340.0,
   "callWall": 340.0,
   "putWall": 330.0,
   "secondCallWall": 335.0,
-  "secondPutWall": 320.0
+  "secondPutWall": 329.0
 }
