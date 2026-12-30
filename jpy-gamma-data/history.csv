@@ -186,3 +186,4 @@ asOf,source,fxyPrice,usdJpyPrice,contractRows,netGammaProxy
 2026-12-28T23:01:53Z,yfinance_FXY_chain:call_plus_put_minus_proxy,56.29,162.692,56,2338.2306614909708
 2026-12-29T14:00:11Z,yfinance_FXY_chain:call_plus_put_minus_proxy,56.29,162.738,49,101.54590048920619
 2026-12-29T21:37:02Z,yfinance_FXY_chain:call_plus_put_minus_proxy,56.25,162.737,56,1998.1934062383275
+2026-12-30T02:17:00Z,yfinance_FXY_chain:call_plus_put_minus_proxy,56.29,162.701,56,2076.4923251306377
